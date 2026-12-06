@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ArkModZipUploader</AssemblyName>
+    <RootNamespace>ArkModZipUploader</RootNamespace>
+    <Version>1.1.1</Version>
+    <Product>ARK 模组直传</Product>
+    <Description>ARK 模组源码打包与 ZIP 上传工具。QQ：1907976915；QQ交流群：390440289。</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <DefaultItemExcludes>$(DefaultItemExcludes);research/**;dist/**;validation/**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>
